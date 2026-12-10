@@ -1,4 +1,5 @@
 import { projects, categories } from '../src/data/projects.ts';
+import { experience } from '../src/data/experience.ts';
 import { chromium } from 'playwright';
 import { mkdir, writeFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
@@ -142,7 +143,7 @@ try {
  const routedOrigin=await page.evaluate(()=>performance.timeOrigin);
  await page.getByRole('link',{name:'CV',exact:true}).click();await page.waitForURL('**/cv/');
  await page.locator('.experience-overview').first().waitFor();
- assert.equal(await page.locator('.experience-overview').count(),4);
+ assert.equal(await page.locator('.experience-overview').count(),experience.length);
  assert.equal(await page.locator('[data-project]').count(),0);
  assert.equal(await page.evaluate(()=>performance.timeOrigin),routedOrigin);
  await page.goBack();await page.waitForURL('**/projects/#parsing');

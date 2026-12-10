@@ -1,125 +1,125 @@
 {
-  "checkedAt": "2026-11-06T04:53:10.991Z",
+  "checkedAt": "2026-12-10T10:25:20.851Z",
   "counts": {
     "stretto": {
-      "downloads": 466168,
-      "stars": 435
+      "downloads": 519853,
+      "stars": 438
     },
     "caches-rs": {
-      "downloads": 178966,
+      "downloads": 189580,
       "stars": 112
     },
     "buffo": {
-      "downloads": 36,
+      "downloads": 38,
       "stars": 3
     },
     "varing": {
-      "downloads": 47842,
+      "downloads": 53019,
       "stars": 6
     },
     "fs4": {
-      "downloads": 79141342,
-      "stars": 121
+      "downloads": 89400962,
+      "stars": 123
     },
     "fmmap": {
-      "downloads": 404454,
+      "downloads": 440843,
       "stars": 119
     },
     "memmapix": {
-      "downloads": 244956,
-      "stars": 42
+      "downloads": 268306,
+      "stars": 43
     },
     "emailaddr": {
-      "downloads": 105,
+      "downloads": 1117,
       "stars": 1
     },
     "hostaddr": {
-      "downloads": 95981,
-      "stars": 3
+      "downloads": 112985,
+      "stars": 4
     },
     "iradix": {
-      "downloads": 10250,
+      "downloads": 10559,
       "stars": 2
     },
     "smol-bytes": {
-      "downloads": 50018,
+      "downloads": 72129,
       "stars": 4
     },
     "skl": {
-      "downloads": 71593,
+      "downloads": 71718,
       "stars": 66
     },
     "tokora": {
-      "downloads": 10041,
+      "downloads": 12063,
       "stars": 13
     },
     "smear": {
-      "downloads": 1785,
+      "downloads": 1790,
       "stars": 1
     },
     "memspan": {
-      "downloads": 10971,
+      "downloads": 12891,
       "stars": 4
     },
     "cronp": {
-      "downloads": 383,
+      "downloads": 1540,
       "stars": 0
     },
     "memberlist": {
-      "downloads": 50816,
+      "downloads": 55573,
       "stars": 144
     },
     "serf": {
-      "downloads": 20542,
-      "stars": 67
+      "downloads": 23680,
+      "stars": 68
     },
     "agnostic": {
-      "downloads": 149763,
+      "downloads": 155086,
       "stars": 29
     },
     "hick": {
-      "downloads": 993,
-      "stars": 40
+      "downloads": 2759,
+      "stars": 42
     },
     "hardware-address": {
-      "downloads": 225501,
+      "downloads": 271230,
       "stars": 1
     },
     "iprfc": {
-      "downloads": 344573,
+      "downloads": 416447,
       "stars": 3
     },
     "iprobe": {
-      "downloads": 220656,
+      "downloads": 264435,
       "stars": 3
     },
     "getifs": {
-      "downloads": 216678,
+      "downloads": 261511,
       "stars": 27
     },
     "peekable": {
-      "downloads": 223449,
+      "downloads": 243308,
       "stars": 24
     },
     "among": {
-      "downloads": 66210,
+      "downloads": 72340,
       "stars": 7
     },
     "atomic-time": {
-      "downloads": 2963468,
-      "stars": 11
+      "downloads": 4233559,
+      "stars": 12
     },
     "wg": {
-      "downloads": 558813,
+      "downloads": 625642,
       "stars": 37
     },
     "whichdisk": {
-      "downloads": 19857,
+      "downloads": 22720,
       "stars": 4
     },
     "skipdb": {
-      "downloads": 8252,
-      "stars": 239
+      "downloads": 8273,
+      "stars": 238
     }
   }
 }
